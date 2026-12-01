@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Asghar Asad | AI Developer",
+  title: "Muhammad Asghar | AI Engineer",
   description:
-    "Portfolio of Asghar Asad, AI Developer and Agentic AI Engineer.",
+    "Portfolio of Muhammad Asghar, AI Engineer specializing in Generative AI, Voice AI, RAG, and AI agents.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
