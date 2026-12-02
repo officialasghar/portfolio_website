@@ -242,6 +242,24 @@ export default function Home() {
         <div className="section-label">05 / CONTACT</div>
         <h2>Let&apos;s build something <em>intelligent.</em></h2>
         <p>Have an AI product idea, automation challenge, or opportunity to collaborate?</p>
+        <div className="contact-links" aria-label="Contact information">
+          <a href="mailto:official.masghar@outlook.com">
+            <small>EMAIL</small>
+            <strong>official.masghar@outlook.com</strong>
+          </a>
+          <a href="tel:+923264963700">
+            <small>PHONE</small>
+            <strong>03264963700</strong>
+          </a>
+          <a href="https://github.com/officialasghar" target="_blank" rel="noreferrer">
+            <small>GITHUB</small>
+            <strong>officialasghar</strong>
+          </a>
+          <a href="https://www.linkedin.com/in/asghar-asad-37ba5b252/" target="_blank" rel="noreferrer">
+            <small>LINKEDIN</small>
+            <strong>Asghar Asad</strong>
+          </a>
+        </div>
         <ContactForm />
       </section>
 
@@ -249,8 +267,10 @@ export default function Home() {
         <a className="brand" href="#home">MA<span>.</span></a>
         <p>© 2026 Muhammad Asghar. Built with passion for AI and intelligent systems.</p>
         <div>
-          <a href="mailto:official.masghar@gmail.com">Email</a>
-          <a href="https://www.linkedin.com/in/asghar-asad-37ba5b252" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="mailto:official.masghar@outlook.com">Email</a>
+          <a href="tel:+923264963700">Phone</a>
+          <a href="https://github.com/officialasghar" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/asghar-asad-37ba5b252/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </footer>
     </main>

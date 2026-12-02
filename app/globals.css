@@ -85,6 +85,12 @@ em { font-family:"Playfair Display",serif; font-weight:600; }
 .contact h2 { font-size:clamp(40px,4.5vw,60px);line-height:.95;letter-spacing:-.05em;max-width:850px;margin:0 auto 14px;}
 .contact h2 em{display:block}.contact p{max-width:570px;margin:0 auto 30px;color:#4e4034;}
 .contact .button { margin:0 auto; }
+.contact-links { max-width:760px; margin:24px auto 0; display:grid; grid-template-columns:repeat(2,1fr); border-top:1px solid var(--line); border-left:1px solid var(--line); }
+.contact-links a { min-height:82px; padding:16px; display:flex; flex-direction:column; justify-content:center; gap:6px; border-right:1px solid var(--line); border-bottom:1px solid var(--line); transition:.2s; }
+.contact-links a:hover { background:var(--ink); color:#fff; }
+.contact-links small { font-family:"DM Mono",monospace; font-size:9px; letter-spacing:.12em; color:var(--brown); }
+.contact-links a:hover small { color:var(--lime); }
+.contact-links strong { font-size:13px; overflow-wrap:anywhere; }
 .contact-form { max-width:760px; margin:32px auto 0; padding:24px; text-align:left; background:var(--paper); border:1px solid var(--ink); box-shadow:10px 10px 0 rgba(17,29,27,.12); }
 .contact-form label { display:flex; flex-direction:column; gap:9px; font-family:"DM Mono",monospace; font-size:10px; letter-spacing:.08em; text-transform:uppercase; }
 .form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; }
@@ -108,6 +114,7 @@ footer p { margin:0;color:#8d9896;}footer div{display:flex;gap:24px;}
   .hero-art{min-height:330px}.portrait{width:190px;height:240px}.floating-card{transform:scale(.78)}
   .section{padding:46px 20px}.about h2,.skills h2,.projects h2{font-size:32px}.about-stats{gap:8px}.skill-grid,.project-grid{grid-template-columns:1fr}
   .experience-card{gap:14px}.experience-card + .experience-card{margin-top:18px}.project-card{min-height:230px}.contact{padding:48px 20px}.contact h2{font-size:36px}
+  .contact-links{grid-template-columns:1fr}
   .contact-form{padding:20px}.form-row{grid-template-columns:1fr}
   footer{height:auto;padding:35px 20px;gap:25px;flex-direction:column;text-align:center}
 }
