@@ -19,7 +19,7 @@ import {
   Trophy,
 } from "lucide-react";
 import { useEffect, useRef } from "react";
-import type { MouseEvent, ReactNode } from "react";
+import type { ReactNode } from "react";
 import styles from "./AboutSection.module.css";
 
 const resumePath = "/M_Asghar_Resume.pdf";
@@ -28,37 +28,6 @@ const resumeFilename = "Muhammad_Asghar_Resume.pdf";
 type AboutSectionClientProps = {
   signatureFontClass: string;
 };
-
-async function downloadResume(event: MouseEvent<HTMLAnchorElement>) {
-  event.preventDefault();
-
-  try {
-    const response = await fetch(resumePath);
-    if (!response.ok) {
-      throw new Error(`Resume download failed with status ${response.status}`);
-    }
-
-    const blobUrl = URL.createObjectURL(await response.blob());
-    const downloadLink = document.createElement("a");
-    downloadLink.href = blobUrl;
-    downloadLink.download = resumeFilename;
-    downloadLink.hidden = true;
-    document.body.appendChild(downloadLink);
-    downloadLink.click();
-    downloadLink.remove();
-    window.setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
-  } catch (error) {
-    console.error("Could not fetch the resume; using the direct download link.", error);
-
-    const fallbackLink = document.createElement("a");
-    fallbackLink.href = resumePath;
-    fallbackLink.download = resumeFilename;
-    fallbackLink.hidden = true;
-    document.body.appendChild(fallbackLink);
-    fallbackLink.click();
-    fallbackLink.remove();
-  }
-}
 
 function PythonIcon() {
   return (
@@ -256,7 +225,6 @@ export default function AboutSectionClient({
             href={resumePath}
             download={resumeFilename}
             aria-label="Download Muhammad Asghar's resume"
-            onClick={downloadResume}
           >
             Download Resume <ArrowDownToLine size={17} aria-hidden="true" />
           </a>
