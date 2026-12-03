@@ -1,4 +1,6 @@
+import AboutSection from "./AboutSection";
 import ContactForm from "./ContactForm";
+import ProjectsSection from "./ProjectsSection";
 
 export default function Home() {
   const skills = [
@@ -8,51 +10,6 @@ export default function Home() {
     ["Backend", "Python", "FastAPI", "Flask", "REST APIs", "Pydantic", "SQLAlchemy"],
     ["Frontend", "React", "Next.js", "JavaScript", "HTML & CSS"],
     ["Data & MLOps", "PostgreSQL", "FAISS", "Qdrant", "Chroma", "Docker", "Git"],
-  ];
-
-  const projects = [
-    {
-      number: "01",
-      category: "VOICE AI",
-      title: "24/7 AI Call Handling",
-      description: "A real-time inbound voice agent that captures caller details, saves call records, sends emails, and transfers calls on request.",
-      stack: ["LiveKit", "Twilio", "Deepgram", "ElevenLabs"],
-    },
-    {
-      number: "02",
-      category: "REAL-TIME TRANSLATION",
-      title: "Spanish–English Call Translation",
-      description: "Live bidirectional phone-call translation between Spanish-speaking customers and English-speaking support agents.",
-      stack: ["LiveKit", "Twilio", "OpenAI", "Python"],
-    },
-    {
-      number: "03",
-      category: "AI AUTOMATION",
-      title: "Lead Generation & Outreach",
-      description: "Scrapes local businesses, verifies emails, detects lead signals with an LLM, and creates personalized outreach campaigns.",
-      stack: ["Python", "LLMs", "React", "Next.js"],
-    },
-    {
-      number: "04",
-      category: "MULTI-AGENT AI",
-      title: "AI Task Management",
-      description: "Multi-agent workflows for task assignment, status tracking, deadlines, team management, and persistent memory.",
-      stack: ["LangGraph", "LangChain", "FastAPI", "PostgreSQL"],
-    },
-    {
-      number: "05",
-      category: "EDUCATIONAL AI",
-      title: "Exam Generator & Assessment",
-      description: "Generates exam papers from documents with configurable difficulty and marks, plus an AI-powered self-assessment module.",
-      stack: ["LLMs", "RAG", "Python", "Web App"],
-    },
-    {
-      number: "06",
-      category: "CAREER AI",
-      title: "AI Interviewer",
-      description: "Conducts role-specific technical and HR mock interviews, evaluates answers with NLP, and provides scored feedback with improvement suggestions.",
-      stack: ["LLMs", "NLP", "FastAPI", "Web App"],
-    },
   ];
 
   return (
@@ -117,29 +74,7 @@ export default function Home() {
         <div>VOICE AI <span>✦</span> LANGCHAIN <span>✦</span> LANGGRAPH <span>✦</span> GENERATIVE AI <span>✦</span> RAG <span>✦</span> FASTAPI <span>✦</span> PYTHON <span>✦</span> AI AGENTS</div>
       </div>
 
-      <section className="section about" id="about">
-        <div>
-          <div className="section-label">01 / ABOUT</div>
-          <h2>Turning language models into <em>working systems.</em></h2>
-        </div>
-        <div className="about-copy">
-          <p className="lead">
-            I&apos;m an AI Engineer focused on turning language models into
-            reliable, production-ready applications.
-          </p>
-          <p>
-            With over a year of hands-on experience, I work across real-time voice
-            pipelines, RAG systems, tool-calling agents, FastAPI backends, and
-            React/Next.js frontends. I hold a BS in Software Engineering with a
-            3.76/4.00 CGPA.
-          </p>
-          <div className="about-stats">
-            <div><strong>1+</strong><span>Year experience</span></div>
-            <div><strong>3.76</strong><span>CGPA / 4.0</span></div>
-            <div><strong>BS</strong><span>Software Engineering</span></div>
-          </div>
-        </div>
-      </section>
+      <AboutSection />
 
       <section className="section experience" id="experience">
         <div className="section-label">02 / EXPERIENCE</div>
@@ -212,31 +147,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section projects" id="projects">
-        <div className="projects-heading">
-          <div>
-            <div className="section-label">04 / SELECTED WORK</div>
-            <h2>Ideas built into <em>products.</em></h2>
-          </div>
-          <p>Selected AI systems and experiments spanning agents, retrieval, automation, and voice.</p>
-        </div>
-        <div className="project-grid">
-          {projects.map((project) => (
-            <article className="project-card" key={project.number}>
-              <div className="project-top">
-                <span>{project.number}</span>
-                <b>↗</b>
-              </div>
-              <div className="project-category">{project.category}</div>
-              <h3>{project.title}</h3>
-              <p>{project.description}</p>
-              <div className="project-stack">
-                {project.stack.map((item) => <span key={item}>{item}</span>)}
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
+      <ProjectsSection />
 
       <section className="contact" id="contact">
         <div className="section-label">05 / CONTACT</div>
